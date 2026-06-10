@@ -1,0 +1,46 @@
+# ui or web app
+streamlit
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+numpy
+pytz
+nest-asyncio
+
+# google cloud platform
+google-cloud-storage
+google-cloud-aiplatform
+google-cloud-discoveryengine
+google-cloud-documentai
+cloud-sql-python-connector
+
+# vector db & retrieval
+qdrant-client
+flashrank
+redis
+sqlalchemy
+pg8000
+
+# langchain & agentic orchestration
+langchain
+langgraph
+langchain-google-vertexai
+langchain-groq
+langchain-community
+langchain-openai
+pydantic>=2.0.0
+
+# data ingestion & office parsing
+unstructured
+python-pptx
+python-docx
+pypdf
+beautifulsoup4
+
+# observability & distributed tracing
+langsmith
+logfire
+logfire[fastapi]
+logfire[requests]
+loguru
